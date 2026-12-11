@@ -1,1 +1,1 @@
-# release-automation-demo
+# Simple release-automation-demo
