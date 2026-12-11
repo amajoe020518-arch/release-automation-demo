@@ -2,7 +2,7 @@ changelog:
   categories:
     - title: New Features
       labels: [enhancement]
-    -  title: Bug Fixes
+    - title: Bug Fixes
       labels: [bug]
     - title: Other Changes
       labels: ["*"]
